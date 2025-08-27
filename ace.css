@@ -1,0 +1,7 @@
+h2{
+    letter-spacing: 4px; text-align: center; color: blue;
+}
+p{text-align: center; letter-spacing: 3px; background-color: orange;}
+.idan{
+    background-image: url("images/R.jpg");
+}
